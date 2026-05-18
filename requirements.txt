@@ -1,0 +1,7 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+mem0ai==0.1.38
+google-generativeai==0.8.3
+pydantic==2.9.2
+pydantic-settings==2.6.1
+httpx==0.27.2
